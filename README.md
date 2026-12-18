@@ -1,48 +1,31 @@
+<h1 align="center">Dylan Gómez</h1>
+<p align="center">Estudiante de Licenciatura en Sistemas (UNLP) · Python</p>
 
-<!-- Encabezado animado -->
-<h1 align="center">¡Hola! 👋 Soy Dylan Gómez</h1>
-<h3 align="center">Estudiante de Sistemas | Python Developer en progreso 🚀</h3>
+### Sobre mí
+- Cursando 2º año de la **Licenciatura en Sistemas** en la UNLP.
+- Enfocado en **Python**, automatización (Selenium) y desarrollo web.
+- Busco mi primera experiencia laboral como **Python Developer Junior**.
 
-
-<!-- Breve presentación -->
-### 👨‍💻 Sobre mí
-- 🎓 Estudiante de **Licenciatura en Sistemas (UNLP)**, actualmente en 2º año.  
-- 🐍 Apasionado por **Python**, machine learning, desarrollo web y automatización.  
-- 📚 Construyendo proyectos en **Udemy & autodidacta**, y compartiéndolos aquí en GitHub.  
-- 🚀 Buscando mi primera oportunidad como **Desarrollador Python Junior**.  
-- 🌱 Actualmente aprendiendo **Selenium y desarrollo web**
-
-
-
-### 🛠️ Tecnologías y herramientas
-<div style="display: flex; gap: 8px; align-items: center;">
+### Tecnologías
+<p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="32" height="32">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="32" height="32">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="32" height="32">
-</div>
+</p>
 
-<br>
-
-### 🚀 Proyectos Destacados  
+### Proyectos
 <a href="https://github.com/DylanGomezunlp/Figurace/tree/main/Figurace">
-  <img src="https://github.com/DylanGomezunlp/DylanGomezunlp/blob/main/gatubi%20logo.png" alt="Figurace Logo" width="60px">
+  <img src="https://github.com/DylanGomezunlp/DylanGomezunlp/blob/main/gatubi%20logo.png" alt="Figurace" width="60px">
 </a>
 
-
-
 <details>
-<summary>📘 Repositorios de Materias y Prácticas</summary>
+<summary>Prácticas de la facultad</summary>
 <br>
-<a href="https://github.com/DylanGomezunlp/Practicas"><img width="263" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=DylanGomezunlp&repo=Practicas&theme=react&bg_color=1F222E&title_color=ffffff&icon_color=F8D866&hide_border=true"></a>
+<a href="https://github.com/DylanGomezunlp/Practicas">
+  <img width="263" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=DylanGomezunlp&repo=Practicas&theme=react&bg_color=1F222E&title_color=ffffff&icon_color=F8D866&hide_border=true">
+</a>
 </details>
 
----
-
-### 📬 Contacto
-- ✉️ **Email:** [dylangomezu@gmail.com](mailto:dylangomezu@gmail.com)  
-- 🌐 **GitHub:** [github.com/DylanGomezunlp](https://github.com/DylanGomezunlp)  
----
-
-
-
-
+### Contacto
+- Email: [dylangomezu@gmail.com](mailto:dylangomezu@gmail.com)
+- GitHub: [DylanGomezunlp](https://github.com/DylanGomezunlp)
