@@ -33,6 +33,7 @@
 
 ---
 
+
 ### 📌 Proyectos Destacados
 
 <table>
@@ -40,13 +41,11 @@
     <td width="50%" valign="top">
       <h4 align="center">🏋️ Siempre Gym</h4>
       <p>
-        Aplicación web con base de datos para la gestión de usuarios, clases y reservas de un gimnasio.<br><br>
-        <strong>Rol:</strong> Analista Funcional, Diseño UI, QA y colaboración en desarrollo. Gestión de tareas con <strong>Taiga</strong>.
+        Aplicación web con base de datos para la gestión de usuarios, clases y reservas de un gimnasio (Proyecto grupal - UNLP).<br><br>
+        <strong>Rol:</strong> Analista Funcional (historias de usuario), Diseño UI, QA y colaboración en desarrollo. Gestión con <strong>Taiga</strong>.
       </p>
       <p align="center">
-        <a href="https://github.com/DylanGomezunlp/LINK-A-SIEMPRE-GYM">
-          <img src="https://img.shields.io/badge/Ver_Repositorio-181717?style=flat-square&logo=github&logoColor=white" alt="Ver Siempre Gym"/>
-        </a>
+        <img src="https://img.shields.io/badge/Repositorio_Privado-FCA121?style=flat-square&logo=gitlab&logoColor=white" alt="Repositorio privado en GitLab"/>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -67,11 +66,3 @@
     </td>
   </tr>
 </table>
-
-<details>
-<summary>📂 Prácticas de la facultad</summary>
-<br>
-<a href="https://github.com/DylanGomezunlp/Practicas">
-  <img width="263" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=DylanGomezunlp&repo=Practicas&theme=react&bg_color=1F222E&title_color=ffffff&icon_color=F8D866&hide_border=true" alt="Repo Prácticas">
-</a>
-</details>
